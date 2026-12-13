@@ -1,37 +1,35 @@
-🛡️ VibeShield – AI Security Auditor
+# 🛡️ VibeShield – AI Security Auditor
 
-About the Project
+## About the Project
+VibeShield is an AI-powered security auditing application designed to help developers identify potential security vulnerabilities in code and configuration files and improve application security.
 
-VibeShield is an AI-powered security auditing application designed to help developers identify potential security vulnerabilities and improve application security.
+## Objectives
+- Identify potential security vulnerabilities
+- Perform AI-assisted security analysis
+- Categorize security risks across Secrets, Database Rules, Prompt Safety, and Auth Hygiene
+- Provide actionable security recommendations and code fixes
+- Improve application security awareness
 
-Objectives
+## Features
+- **AI-Powered Security Auditing:** Scan pasted code snippets, configuration files, or GitHub Raw URLs
+- **0–100 Security Score & Category Breakdown:** Visualizes overall risk alongside Secrets Protection, Database & Access Rules, Prompt & Input Safety, and Auth & Session Hygiene
+- **Before-and-After Diff & Rescan:** Compare vulnerable vs. patched code and re-verify fixes
+- **Scan History & Report Exports:** Review past scans and export detailed reports as PDF, Markdown, or checklists
 
-- Identify potential security vulnerabilities.
-- Perform AI-assisted security analysis.
-- Identify security risks.
-- Provide security recommendations.
-- Improve application security awareness.
-
-Features
-
-- AI-powered security auditing.
-- Vulnerability analysis.
-- Risk identification.
-- Security recommendations.
-- User-friendly dashboard.
-
-Technologies Used
-
-- TypeScript
-- Node.js
+## Technologies Used
+- TypeScript & React
+- Node.js & Express
 - Vite
-- Google AI Studio
-- Git and GitHub
+- Google AI Studio (Gemini API)
+- Git & GitHub
 
-Project Structure
-
+## Project Structure
+```text
 VibeShield/
 ├── src/
+│   ├── components/
+│   ├── data/
+│   └── utils/
 ├── server.ts
 ├── index.html
 ├── package.json
@@ -39,43 +37,3 @@ VibeShield/
 ├── vite.config.ts
 ├── .env.example
 └── README.md
-
-Installation
-
-1. Clone the repository:
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-2. Open the project:
-
-cd VibeShield
-
-3. Install dependencies:
-
-npm install
-
-4. Configure your environment variables using ".env.example".
-
-5. Start the application:
-
-npm run dev
-
-Future Enhancements
-
-- Advanced AI security scanning.
-- Improved vulnerability detection.
-- Detailed security reports.
-- Real-time security monitoring.
-
-Developer
-
-Project: VibeShield
-Type: AI-Based Cybersecurity Application
-Development Tool: Google AI Studio
-Platform: GitHub
-
-License
-
-Developed for educational and learning purposes.
-
-VibeShield – Smarter Security Through Artificial Intelligence 🛡️
