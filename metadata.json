@@ -1,0 +1,6 @@
+{
+  "name": "VibeShield",
+  "description": "AI-powered security auditor built for indie developers and non-coders using AI app builders. Detect leaked keys, insecure rules, prompt injections, and auth bypasses with plain-English fixes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
